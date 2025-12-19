@@ -1,140 +1,146 @@
-# 👋 Mayank Savita
+<!-- ========================= -->
+<!--     DEVOPS PORTFOLIO      -->
+<!-- ========================= -->
 
-**DevOps Engineer | AWS | Kubernetes | CI/CD | IaC**
+<div align="center">
 
-📧 Email: [mksavita8@gmail.com](mailto:mksavita8@gmail.com)
-📞 Contact: +91-7223018774
-🔗 LinkedIn: [https://www.linkedin.com/in/mayank-savita](https://www.linkedin.com/in/mayank-savita)
-💻 Portfolio: [https://username.github.io](https://username.github.io) *(replace with your actual URL)*
-🐙 GitHub: [https://github.com/username](https://github.com/username) *(optional)*
+# 🚀 Mayank Savita  
+### DevOps Engineer | AWS ☁️ | Kubernetes ⚙️ | CI/CD 🔁 | IaC 🏗️
 
----
+📧 **mksavita8@gmail.com** &nbsp; | &nbsp; 📞 **+91-7223018774**  
+🔗 [LinkedIn](https://www.linkedin.com/in/mayank-savita) • 💻 [GitHub](https://github.com/username) • 🌐 [Portfolio](https://username.github.io)
 
-## 🚀 About Me
-
-DevOps Engineer with **4.5+ years of hands-on experience** in cloud operations, CI/CD automation, infrastructure troubleshooting, and container orchestration. Strong expertise in **AWS, Jenkins, GitHub Actions, Docker, Kubernetes (EKS), Terraform, and Ansible**. Proven ability to resolve production issues, improve deployment reliability, and optimize automation workflows in fast-paced environments.
+</div>
 
 ---
 
-## 🛠️ Technical Skills
+## 👨‍💻 About Me
 
-### Languages & Scripting
+> DevOps Engineer with **4.5+ years of hands-on experience** building and operating **reliable, secure, and scalable cloud platforms**.  
+> Experienced in **AWS cloud operations, CI/CD automation, container orchestration, and infrastructure as code**.  
+> Passionate about **automation, stability, and production-grade systems**.
 
-* Python, Bash, Shell, Groovy, YAML
+---
 
-### CI/CD & Automation
+## 🧰 Tech Stack
 
-* Jenkins, GitHub Actions, Harness
+<table>
+<tr>
+<td width="50%">
 
-### Containerization & Orchestration
+### ⚙️ Automation & CI/CD
+- Jenkins, GitHub Actions, Harness  
+- Groovy, YAML, Bash, Shell  
 
-* Docker, Kubernetes (EKS), Helm
+### 🐳 Containers & Orchestration
+- Docker  
+- Kubernetes (EKS)  
+- Helm  
 
-### Infrastructure as Code & Configuration
+</td>
+<td width="50%">
 
-* Terraform, Ansible
+### ☁️ Cloud & IaC
+- AWS, Azure  
+- Terraform  
+- Ansible  
 
-### Artifact & Code Quality
+### 📊 Observability & Artifacts
+- Prometheus, Grafana  
+- SonarQube  
+- Artifactory, Nexus  
 
-* Maven, SonarQube, Artifactory, Nexus
-
-### Monitoring & Logging
-
-* Prometheus, Grafana
-
-### Cloud Platforms
-
-* AWS, Azure
-
-### Version Control & Collaboration
-
-* Git, GitHub, Bitbucket
-* JIRA, Confluence
+</td>
+</tr>
+</table>
 
 ---
 
 ## 💼 Professional Experience
 
-### **Opus Technologies** — Pune, India
+### 🏢 **Opus Technologies** — *Pune, India*  
+**Senior Tech Engineer**  
+🗓️ *Aug 2025 – Present*
 
-**Senior Tech Engineer**
-*August 2025 – Present*
-
-**Responsibilities**
-
-* Designed and developed **Harness CI/CD pipelines** and reusable templates to support consistent deployment workflows.
-* Created and optimized **Bash and Shell scripts** to automate continuous testing using **Selenium Grid / Selenium Server**.
-* Performed deep troubleshooting of **CI/CD pipeline failures**, identifying root causes and ensuring uninterrupted delivery processes.
-* Supported end-to-end application deployments through Harness and contributed to improved infrastructure reliability.
+- Designed **Harness CI/CD pipelines** with reusable templates for consistent deployments  
+- Automated **continuous testing** using Bash/Shell with Selenium Grid  
+- Troubleshot complex pipeline failures ensuring uninterrupted delivery  
+- Supported end-to-end deployments and improved infrastructure reliability  
 
 ---
 
-### **Nagarro Software Pvt. Ltd.** — Pune, India
+### 🏢 **Nagarro Software Pvt. Ltd.** — *Pune, India*  
+**Senior DevOps Engineer**  
+🗓️ *Jun 2021 – Aug 2025*
 
-**Senior DevOps Engineer**
-*June 2021 – August 2025*
-
-**Responsibilities**
-
-* Built and maintained **scalable Jenkins pipelines** using **Groovy and Shared Libraries**, reducing manual intervention and increasing deployment speed.
-* Provisioned infrastructure using **Terraform** and ensured configuration consistency with **Ansible playbooks**.
-* Automated routine operations using **Python, Bash, and Shell**, improving operational efficiency.
-* Managed **Kubernetes workloads on AWS EKS**, including deployments, networking troubleshooting, and capacity management.
-* Developed **reusable Helm charts** for standardized Kubernetes deployments.
-* Integrated **DevSecOps tools** into CI/CD pipelines to strengthen security and compliance.
-* Managed artifact repositories using **Nexus and Artifactory**, including automated artifact cleanup.
-* Configured **Prometheus and Grafana dashboards** for proactive monitoring and issue detection.
-* Implemented **semantic-release workflows** for automated versioning and tagging.
-* Ensured secure secrets management using **AWS KMS and GitHub Actions**.
-* Led **AWS cost optimization initiatives**, achieving approximately **20% reduction in infrastructure costs**.
+- Built **scalable Jenkins pipelines** using Groovy & Shared Libraries  
+- Provisioned AWS infrastructure using **Terraform** and configured systems with **Ansible**  
+- Managed **Kubernetes workloads on EKS**, including networking and capacity planning  
+- Created **reusable Helm charts** for standardized deployments  
+- Integrated **DevSecOps tools** into CI/CD pipelines  
+- Managed **Artifactory & Nexus**, including automated artifact cleanup  
+- Implemented **Prometheus & Grafana** for proactive monitoring  
+- Automated versioning using **semantic-release**  
+- Ensured secure secrets handling via **AWS KMS & GitHub Actions**  
+- Achieved **~20% AWS cost optimization** through resource analysis  
 
 ---
 
-## 📂 Key DevOps Projects (Suggested Representation)
+## 🧪 Featured DevOps Projects
 
-> *(You can link GitHub repositories here if available)*
+### 🔹 CI/CD Pipeline Automation
+**Tools:** Jenkins, GitHub Actions, Docker, AWS  
+- End-to-end pipelines: Build → Test → Scan → Package → Deploy  
+- Shared libraries for reusable pipeline logic  
 
-### 🔹 CI/CD Automation with Jenkins & GitHub Actions
-
-* End-to-end pipelines for build, test, artifact publishing, and deployment
-* Groovy-based shared libraries and reusable workflows
+---
 
 ### 🔹 Kubernetes Deployment on AWS EKS
+**Tools:** Kubernetes, Helm, AWS EKS  
+- Standardized deployments using Helm charts  
+- Secure secrets handling and environment isolation  
 
-* Helm-based application deployments
-* Secure secrets handling and environment standardization
+---
 
-### 🔹 Infrastructure Provisioning using Terraform
+### 🔹 Infrastructure as Code (Terraform)
+**Tools:** Terraform, AWS  
+- Modular Terraform code for cloud infrastructure  
+- Environment separation with remote state management  
 
-* AWS infrastructure provisioning with modular Terraform
-* Environment separation and remote state management
+---
 
 ### 🔹 Monitoring & Observability
-
-* Prometheus metrics collection
-* Grafana dashboards for application and infrastructure health
+**Tools:** Prometheus, Grafana  
+- Custom dashboards for infra & application health  
+- Proactive alerting and performance tracking  
 
 ---
 
 ## 🎓 Education
 
-**Bachelor of Technology (B.Tech)**
-Computer Science and Engineering
-**Technocrat Institute of Technology (RGPV)** — Bhopal, India
-*2017 – 2021*
+🎓 **B.Tech — Computer Science & Engineering**  
+Technocrat Institute of Technology (RGPV), Bhopal  
+🗓️ *2017 – 2021*
 
 ---
 
-## 🏆 Achievements & Certifications
+## 🏆 Certifications & Achievements
 
-* **Oracle Certified Associate – Java SE 8 Programmer**
-  Certificate No: 272822455OCAJSE8
-* **Kubernetes Certification** *(as mentioned in resume)*
-* Nominated and featured **3 consecutive times** on **Nagarro Cheer Board** for exceptional project contributions
+- 🏅 **Oracle Certified Associate — Java SE 8**  
+- 🏅 **Kubernetes Certification**  
+- 🌟 Featured **3× consecutively** on *Nagarro Cheer Board*  
 
 ---
 
-## 📫 Contact
+## 📬 Let’s Connect
 
-* 📧 Email: [mksavita8@gmail.com](mailto:mksavita8@gmail.com)
-* 🔗 LinkedIn: [https://www.linkedin.com/in/mayank-savita](https://www.linkedin.com/in/mayank-savita)
+📧 Email: **mksavita8@gmail.com**  
+🔗 LinkedIn: [Mayank Savita](https://www.linkedin.com/in/mayank-savita)
+
+---
+
+<div align="center">
+
+### ⚡ “Automate everything, secure what matters, and keep production boring.”  
+
+</div>
