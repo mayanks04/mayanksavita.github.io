@@ -1,155 +1,147 @@
-# 👋 Hi, I'm Ayushi Tripathi  
-### 🚀 Generative AI Engineer | Senior Software Engineer | Java & Cloud Enthusiast  
+<!-- Profile Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=180&section=header&text=Ayushi%20Tripathi&fontSize=38&fontColor=ffffff&animation=fadeIn" />
+</p>
 
-📍 Pune, Maharashtra, India  
-📧 tripathiayushiofficial333@gmail.com  
-📞 +91 8962600535  
-🔗 [LinkedIn](https://www.linkedin.com/in/ayushi-tripathi-242004193/)  
+<h2 align="center">🚀 Generative AI Engineer | Senior Software Engineer</h2>
 
----
-
-## 🧠 About Me  
-
-I am a **Generative AI Engineer with 4.5 years of total experience**, including **1+ year of hands-on experience in GenAI solution development**.  
-I specialize in **LLM-powered applications**, **Retrieval-Augmented Generation (RAG)**, and **cloud-native AI systems**, with a strong foundation in **Java backend engineering**.
-
-💡 I enjoy building **scalable, secure, and production-ready AI solutions** that solve real-world problems.
-
----
-
-## 🧬 Core Expertise  
-
-### 🤖 Generative AI & LLMs  
-- Large Language Models (LLMs)  
-- Prompt Engineering  
-- Retrieval-Augmented Generation (RAG)  
-- Embeddings & Vector Databases  
-- LangChain, Hugging Face, Transformers  
-- OpenAI APIs & AWS Bedrock  
-- Model Evaluation & Responsible AI  
-
-### 💻 Backend & Programming  
-- **Java 8**, **Python**  
-- Spring Boot, Hibernate ORM  
-- Microservices & RESTful APIs  
-- Spring Security, JWT, OAuth2  
-- SOLID Principles, HATEOAS  
-
-### ☁️ Cloud & DevOps  
-- AWS (S3, Lambda, Bedrock – exposure)  
-- Azure Fundamentals  
-- Docker & Kubernetes  
-- CI/CD Pipelines  
-
-### 🗄️ Databases  
-- PostgreSQL, MySQL  
-- RDBMS Concepts  
-- CRUD Operations  
-
-### 🧪 Tools & Testing  
-- JUnit, Mockito  
-- Git, GitHub  
-- Swagger / OpenAPI  
-- Linux, Log4j  
+<p align="center">
+  <a href="https://www.linkedin.com/in/ayushi-tripathi-242004193/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:tripathiayushiofficial333@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=AyushiTripathi&label=Profile%20Views&color=blueviolet" />
+</p>
 
 ---
 
-## 💼 Professional Experience  
+## 👩‍💻 About Me  
 
-### 🏥 **CitiusTech Healthcare Technology Pvt. Ltd**  
-**Senior Software Engineer** | *Mar 2025 – Present* | Pune  
+💡 **Generative AI Engineer with 4.5 years of total experience**, including **1+ year building real-world GenAI solutions**.  
+I design and deploy **LLM-powered, cloud-native applications** using **RAG pipelines**, **vector databases**, and **enterprise-grade backend systems**.
 
-- Completed **intensive 1-month GenAI hands-on training** covering LLMs, RAG, embeddings, vector DBs, and LangChain  
-- Built **POCs** for:
-  - 📄 Document Intelligence  
-  - 💬 Chat-based Q&A Systems  
-  - 📝 Text Summarization  
-- Worked with **Python, Hugging Face, LangChain**, and **AWS AI services**  
-- Explored **secure deployment patterns** and **responsible AI practices**  
-- Collaborated on **AI-driven automation use cases**
+🎯 Focus Areas:
+- Production-ready AI systems
+- Secure & scalable LLM integration
+- Backend + AI system design
 
 ---
 
-### 🛒 **Filix Ecom Solutions Pvt. Ltd**  
-**Java Developer** | *Sep 2023 – Mar 2025* | Remote  
+## 🧠 GenAI Core Skills  
 
-- Designed components from scratch using **SOLID principles**, saving **15+ hours/week**  
-- Improved database efficiency by **30%** using **Hibernate ORM**  
-- Implemented **Spring Security**, reducing vulnerabilities by **25%**
+🟣 **Generative AI & LLMs**
+- Large Language Models (LLMs)
+- Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
+- Embeddings & Vector Databases
+- LangChain, Hugging Face, Transformers
+- OpenAI APIs, AWS Bedrock
+- Model Evaluation & Responsible AI
 
----
+🟣 **Programming & Backend**
+- Java 8, Python
+- Spring Boot, Hibernate ORM
+- REST APIs, Microservices
+- Spring Security, JWT, OAuth2
+- SOLID Principles, HATEOAS
 
-### 💡 **Neudesic Technology Pvt. Ltd**  
-**Associate Consultant** | *May 2022 – Sep 2023* | Bangalore  
+🟣 **Cloud & DevOps**
+- AWS (S3, Lambda, Bedrock – exposure)
+- Azure Fundamentals
+- Docker & Kubernetes
+- CI/CD Pipelines
 
-- Improved DB performance by **25%** using JDBC & Hibernate  
-- Designed **scalable REST APIs**, boosting performance by **30%**  
-- Followed **Agile practices**, reducing delivery time by **20%**
-
----
-
-### 🏦 **Newgen Software (Product – Banking Domain)**  
-**Software Engineer** | *Jun 2021 – May 2022* | Mumbai  
-
-- Optimized data operations using **MySQL CRUD**  
-- Reduced production issues by **50%** through rigorous code reviews  
-- Delivered **2 production releases**, improving system functionality by **15%**
-
----
-
-## 🧪 Featured Projects  
-
-### 📄 **PDF Chatbot (GenAI Project)**  
-**Tech:** Python, LangChain, Pinecone / Qdrant, AWS Bedrock  
-
-- Built a **RAG-based Q&A system** to extract insights from documents  
-- Implemented **vector embeddings & semantic search**  
-- Delivered accurate, context-aware responses  
-- 🔗 *Hugging Face Project Link (add here)*  
+🟣 **Databases**
+- PostgreSQL, MySQL
+- RDBMS, CRUD Operations
 
 ---
 
-### 🏢 **SharedSpace – Microservices Platform**  
-**Tech:** Java 8+, Spring Boot, MySQL, RabbitMQ, Swagger  
+## 💼 Experience  
 
-- Developed microservices for onboarding orgs, departments & users  
-- Reduced manual data handling by **30%**  
-- Integrated **RabbitMQ** for real-time email notifications  
-- Implemented **HATEOAS** for hypermedia-driven APIs  
+### 🏥 CitiusTech Healthcare Technology Pvt. Ltd  
+**Senior Software Engineer** | *Mar 2025 – Present*
 
----
-
-## 🎓 Education  
-
-🎓 **Bachelor of Technology – Computer Science Engineering**  
-**Lakshmi Narain College of Technology Excellence (LNCTE)**  
-📍 Bhopal, MP | *2017 – 2021*  
+- Completed intensive **GenAI hands-on training**
+- Built **POCs for RAG-based Q&A, document intelligence & summarization**
+- Worked with **LangChain, Hugging Face, Python**
+- Applied **secure AI deployment patterns**
+- Explored **AI automation use cases**
 
 ---
 
-## 📜 Certifications  
+### 🛒 Filix Ecom Solutions Pvt. Ltd  
+**Java Developer** | *Sep 2023 – Mar 2025*
 
-- ✅ Gen AI Academy – CitiusTech (2025)  
-- ✅ Azure Fundamentals – Microsoft  
-- ✅ Azure Data Fundamentals – Microsoft  
-- ✅ Core Java – NPTEL  
-- ✅ Database Management Systems – NPTEL  
-- ✅ SQL Basic – HackerRank  
+- Designed components using **SOLID principles**
+- Improved DB efficiency by **30%**
+- Reduced vulnerabilities by **25%** using Spring Security
 
 ---
 
-## 🌟 What I Bring  
+### 💡 Neudesic Technology Pvt. Ltd  
+**Associate Consultant** | *May 2022 – Sep 2023*
 
-✔ Strong GenAI + Backend combination  
-✔ Production-ready mindset  
-✔ Cloud & DevOps exposure  
-✔ Fast learner & collaborative team player  
+- Improved API scalability by **30%**
+- Boosted DB performance by **25%**
+- Delivered projects **20% faster** using Agile
 
 ---
 
-### 🤝 Let’s Connect  
+## 🧪 GenAI Projects  
 
-💼 Open to **GenAI Engineer / AI Software Engineer / Backend + AI roles**  
-📬 Reach out via **LinkedIn or Email**  
+### 📄 PDF Chatbot (RAG System)
+**Tech:** Python, LangChain, Pinecone/Qdrant, AWS Bedrock  
 
-⭐ *If you like my work, consider starring my repositories!*
+- Built RAG-based document Q&A system
+- Implemented vector search with embeddings
+- Delivered accurate, context-aware responses
+
+---
+
+### 🏢 SharedSpace – Microservices Platform
+**Tech:** Java, Spring Boot, MySQL, RabbitMQ  
+
+- Reduced manual data handling by **30%**
+- Implemented event-driven notifications
+- Built HATEOAS-driven REST APIs
+
+---
+
+## 📊 GitHub Stats  
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AyushiTripathi&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushiTripathi&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+## 🌙 Dark / ☀ Light Mode Support  
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AyushiTripathi&theme=tokyonight" />
+</p>
+
+---
+
+## 🎓 Certifications  
+
+- Gen AI Academy – CitiusTech  
+- Azure Fundamentals – Microsoft  
+- Azure Data Fundamentals – Microsoft  
+- Core Java – NPTEL  
+- DBMS – NPTEL  
+- SQL – HackerRank  
+
+---
+
+## 🤝 Open To  
+
+✔ Generative AI Engineer  
+✔ AI Software Engineer  
+✔ Backend + GenAI Roles  
+
+📩 Let’s build intelligent systems together!
