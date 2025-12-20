@@ -1,5 +1,5 @@
 # Hi there, I'm Mayank Savita 👋 
-### Senior DevOps Engineer | Cloud Architect | Automation Specialist
+### Senior DevOps Engineer | Cloud Enginner | Automation Specialist
 
 <p align="left">
  <a href="https://github.com/mayanks04">
